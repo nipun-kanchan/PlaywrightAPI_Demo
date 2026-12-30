@@ -1,0 +1,12 @@
+{
+  "cucumber.features": [
+    "PlaywrightPOC/features/**/*.feature"
+  ],
+  "cucumber.glue": [
+    "PlaywrightPOC/features/step-definitions/**/*.ts"
+  ],
+  "cucumberautocomplete.steps": [
+    "PlaywrightPOC/features/step-definitions/*.steps.ts"
+  ],
+  "cucumberautocomplete.syncfeatures": "PlaywrightPOC/features/**/*.feature"
+}
